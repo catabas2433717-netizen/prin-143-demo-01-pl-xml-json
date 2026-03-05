@@ -1,0 +1,8 @@
+{
+    "accountNumber": "1234567890",
+    "amount": "1000.00",
+    "date": "2024-01-01",
+    "status": "Completed",
+    "transactionID": "TXN123456",
+    "transactionType": "Deposit"
+}

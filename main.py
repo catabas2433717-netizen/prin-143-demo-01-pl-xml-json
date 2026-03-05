@@ -1,5 +1,10 @@
+from models.RecordManagement import recordmanagement
+from models.bankingfinancialrecords import BankingFinancialRecords
+from models.entertainment import Entertainment
+from models.governmentservices import GovernmentServices
 from models.student import Student
 from models.subject import Subject
+from models.retail import Retail
 from utilities.utilities import write_to_json, write_to_xml
 
 subject = Subject(code = "PRIN143", students=[
@@ -43,8 +48,31 @@ subject = Subject(code = "PRIN143", students=[
     , Student(lastName="VALE", firstName="JAZREL", address="City of Malolos, Bulacan", reason="Basic lang daw ang IT.", expectation="Gumawa ng bagay na mapapadali ang buhay.")
     , Student(lastName="VILLANUEVA", firstName="NICHO SEBASTIAN", address="Apalit, Pampanga", reason="Ayaw mag medicine related course.", expectation="Too many to mention.")
 ])
+#fileName = subject.__class__.__name__.lower()
+#write_to_xml(subject.as_xml(), fileName)
+#write_to_json(subject.as_json(), fileName)
 
-fileName = subject.__class__.__name__.lower()
+retail = Retail(brandName= "Colgate", price= 100.00, expiry="2025-12-31", batchNumber="12345", category="Toothpaste")
+#fileName = retail.__class__.__name__.lower()
+#write_to_xml(retail.as_xml(), fileName)
+#write_to_json(retail.as_json(), fileName)
 
-write_to_xml(subject.as_xml(), fileName)
-write_to_json(subject.as_json(), fileName)
+entertainment = Entertainment(title="Inception", genre="Sci-fi", releaseYear="2010", duration="148 minutes", rating="PG-13")
+#fileName = entertainment.__class__.__name__.lower()
+#write_to_xml(entertainment.as_xml(), fileName)
+#write_to_json(entertainment.as_json(), fileName)
+
+RecordManagement = recordmanagement(studentID="2021-12345", name="John Doe", program="BS Computer Science", mail="janesmith@university.edu", enrollmentStatus="Enrolled")
+#fileName = recordmanagement.__class__.__name__.lower()
+#write_to_xml(RecordManagement.as_xml(), fileName)
+#write_to_json(RecordManagement.as_json(), fileName)    
+
+bankingFinancialRecords = BankingFinancialRecords(transactionID="TXN123456", accountNumber="1234567890", transactionType="Deposit", amount="1000.00", date="2024-01-01", status="Completed")
+#fileName = bankingFinancialRecords.__class__.__name__.lower()
+#write_to_xml(bankingFinancialRecords.as_xml(), fileName)
+#write_to_json(bankingFinancialRecords.as_json(), fileName)
+
+governmentServices = GovernmentServices(name="John Doe", politicalParty="Democratic Party", positionRunningFor="Mayor", age="45", campaignSlogan="Progress for Everyone", yearsOfExperience="12")
+fileName = governmentServices.__class__.__name__.lower()
+write_to_xml(governmentServices.as_xml(), fileName)
+write_to_json(governmentServices.as_json(), fileName)

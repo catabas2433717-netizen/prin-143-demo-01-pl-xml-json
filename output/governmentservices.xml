@@ -1,0 +1,9 @@
+<?xml version="1.0" ?>
+<governmentServices>
+	<age>45</age>
+	<campaignSlogan>Progress for Everyone</campaignSlogan>
+	<name>John Doe</name>
+	<politicalParty>Democratic Party</politicalParty>
+	<positionRunningFor>Mayor</positionRunningFor>
+	<yearsOfExperience>12</yearsOfExperience>
+</governmentServices>

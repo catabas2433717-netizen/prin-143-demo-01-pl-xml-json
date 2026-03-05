@@ -1,0 +1,9 @@
+<?xml version="1.0" ?>
+<bankingFinancialRecords>
+	<accountNumber>1234567890</accountNumber>
+	<amount>1000.00</amount>
+	<date>2024-01-01</date>
+	<status>Completed</status>
+	<transactionID>TXN123456</transactionID>
+	<transactionType>Deposit</transactionType>
+</bankingFinancialRecords>

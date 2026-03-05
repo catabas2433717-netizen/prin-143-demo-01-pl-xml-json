@@ -1,0 +1,8 @@
+<?xml version="1.0" ?>
+<retail>
+	<batchNumber>12345</batchNumber>
+	<brandName>Colgate</brandName>
+	<category>Toothpaste</category>
+	<expiry>2025-12-31</expiry>
+	<price>100.0</price>
+</retail>

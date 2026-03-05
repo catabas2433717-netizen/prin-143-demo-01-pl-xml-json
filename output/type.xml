@@ -1,0 +1,8 @@
+<?xml version="1.0" ?>
+<recordmanagement>
+	<enrollmentStatus>Enrolled</enrollmentStatus>
+	<mail>janesmith@university.edu</mail>
+	<name>John Doe</name>
+	<program>BS Computer Science</program>
+	<studentID>2021-12345</studentID>
+</recordmanagement>
